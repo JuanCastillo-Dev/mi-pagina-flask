@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Animada con Flask</title>
+    <!-- Vinculación del archivo CSS usando Flask -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1 class="titulo-animado">¡Hola desde Flask!</h1>
+        <p class="subtitulo">Mueve el mouse o presiona el botón para ver la magia.</p>
+        <button id="boton-animar" class="boton">¡Sorpresa!</button>
+        <div id="caja-magica" class="caja"></div>
+    </div>
+
+    <!-- Vinculación del archivo JS usando Flask -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
